@@ -1,25 +1,45 @@
-<img src="./oficina.svg" width="100%" alt="UnitJ47 • Oficina de localização — Ferramentas para RPG Maker em português brasileiro">
+<img src="./art/nocturne.svg" alt="UnitJ47 · Nocturne. Um gato de cachecol vermelho lê à luz da lua, de frente para um castelo." width="100%">
 
-Se um NPC tem uma única fala, eu vou conversar com ele duas vezes. Vai que a segunda muda depois da missão?
+<p align="center"><a href="https://github.com/UnitJ47"><img src="./art/pt-on.svg" alt="Português" width="134"></a>　<a href="https://github.com/UnitJ47/UnitJ47/blob/main/README.en.md"><img src="./art/en.svg" alt="English" width="134"></a></p>
 
-É por isso que faço ferramentas de tradução. Quero que dê pra ler até a piada do vendedor de poções em português, com o nome do herói e as cores da fala no lugar certo.
+<p align="center"><a href="https://github.com/UnitJ47/UnitJ47/blob/main/livro-47.md">✦ Ler o livro 47</a>　·　<a href="https://github.com/UnitJ47?tab=repositories">Projetos</a>　·　<a href="https://github.com/UnitJ47/UnitJ47/tree/main/art">Galeria</a>　·　<a href="https://github.com/UnitJ47?tab=stars">Favoritos</a></p>
 
-### ✦ &nbsp; [Guardatexto](https://github.com/UnitJ47/Guardatexto)
+Eu sou **UnitJ47**. Em RPGs, leio os livros das estantes de todos os NPCs. Na vida real, faço o contrário. Abro um livro e fico imaginando que diálogo apareceria se eu pudesse falar com o figurante lá no fundo.
 
-Meu tradutor de RPG Maker para **Windows**. Ele separa os comandos dos diálogos em TXT e JSON, traduz até 20 arquivos por vez e também reconhece texto em imagens.
+<p align="center"><a href="https://github.com/UnitJ47/UnitJ47/blob/main/livro-47.md#livros"><img src="./art/books-pt.svg" alt="Livros" width="24%"></a> <a href="https://github.com/UnitJ47/UnitJ47/blob/main/livro-47.md#rpg"><img src="./art/dice-pt.svg" alt="RPG" width="24%"></a> <a href="https://github.com/UnitJ47/UnitJ47/blob/main/livro-47.md#hqs"><img src="./art/comics-pt.svg" alt="HQs" width="24%"></a> <a href="https://github.com/UnitJ47/UnitJ47/blob/main/livro-47.md#mangas"><img src="./art/manga-pt.svg" alt="Mangás" width="24%"></a></p>
 
-**[↓ Baixar para Windows x64](https://github.com/UnitJ47/Guardatexto/releases/download/v3.4.7/Guardatexto.exe)** &nbsp; · &nbsp; [Como usar](https://github.com/UnitJ47/Guardatexto#primeira-tradução) &nbsp; · &nbsp; [Código e testes](https://github.com/UnitJ47/Guardatexto)
+<p align="center"><em>Escolha uma das quatro capas. Todas levam à mesma biblioteca.</em></p>
 
-### ✦ &nbsp; Uma fala, dois idiomas
+### ☾　O livro 47
 
-| Idioma | Diálogo no cais |
-| :--- | :--- |
-| **EN** | `\C[6]\N[1]\C[0], the last boat leaves at dawn.` |
-| **PT-BR** | `\C[6]\N[1]\C[0], o último barco parte ao amanhecer.` |
+Na minha primeira noite de trabalho, a bibliotecária só me deu um aviso.
+
+> “Se o livro 47 miar, ponha um pires de leite na página 46.”
+
+<a href="https://github.com/UnitJ47/UnitJ47/blob/main/livro-47.md#hqs"><img src="./art/chave.jpg" alt="Uma pata sai do livro. O gato salta das páginas e volta com uma chave dourada." width="100%"></a>
 
 <details>
-<summary><b>O que são esses códigos no diálogo?</b></summary>
+<summary><b>🗝️　Usar a chave dourada</b></summary>
 
-`\N[1]` mostra o nome do primeiro personagem do banco de dados. `\C[6]` muda a cor do nome e `\C[0]` restaura a cor padrão. Assim, se você batizou o herói de **Pudim**, o barqueiro vai chamar você de **Pudim**.
+*Leia da direita para a esquerda.*
+
+<img src="./art/arquivo.jpg" alt="Ao girar a chave, o gato encontra uma biblioteca inteira de gatos iguais a ele." width="100%">
+
+**Funcionários presentes**　47 gatos.  
+**Funcionários que sabem abrir uma lata**　Você.
 
 </details>
+
+<img src="./art/book.gif" alt="As páginas de um grimório viram sozinhas." width="100%">
+
+### ✦　Ferramentas que eu crio
+
+**[Guardatexto](https://github.com/UnitJ47/Guardatexto)**　<kbd>RPG Maker</kbd>　<kbd>TXT</kbd>　<kbd>JSON</kbd>
+
+Um tradutor para trazer diálogos de jogos para o português. A fala muda, mas o jogo ainda sabe onde pôr o nome do herói e a cor do texto.
+
+[↓ Baixar para Windows](https://github.com/UnitJ47/Guardatexto/releases/download/v3.4.7/Guardatexto.exe)　·　[Guia](https://github.com/UnitJ47/Guardatexto#primeira-tradução)　·　[Código](https://github.com/UnitJ47/Guardatexto/tree/main)
+
+<a href="https://github.com/UnitJ47/UnitJ47/tree/main/art"><img src="./art/cat.gif" alt="O gato da biblioteca pisca em cima dos livros. Abrir a galeria." width="100%"></a>
+
+<p align="center"><sub>Desenhos, GIFs e histórias nesta <a href="https://github.com/UnitJ47/UnitJ47/tree/main/art">estante</a>　✦　<a href="https://github.com/UnitJ47/UnitJ47/blob/main/livro-47.md#rpg">Jogar mais um turno</a></sub></p>
