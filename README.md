@@ -1,16 +1,19 @@
-## Hi there 👋
+<img src="./oficina.svg" width="100%" alt="UnitJ47 • Oficina de localização — Ferramentas para RPG Maker em português brasileiro">
 
-<!--
-**UnitJ47/UnitJ47** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+Se um NPC tem uma única fala, eu vou conversar com ele duas vezes. Vai que a segunda muda depois da missão?
 
-Here are some ideas to get you started:
+É por isso que faço ferramentas de tradução. Quero que dê pra ler até a piada do vendedor de poções em português, com o nome do herói e as cores da fala no lugar certo.
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+### ✦ &nbsp; Uma fala, dois idiomas
+
+| | Diálogo na taverna |
+| :--- | :--- |
+| **EN** | `\C[6]\N[1]\C[0], the last boat leaves at dawn.` |
+| **PT-BR** | `\C[6]\N[1]\C[0], o último barco parte ao amanhecer.` |
+
+<details>
+<summary><b>O que são esses códigos no diálogo?</b></summary>
+
+`\N[1]` mostra o nome do primeiro personagem do banco de dados. `\C[6]` muda a cor do nome e `\C[0]` restaura a cor padrão. Assim, se você batizou o herói de **Pudim**, o barqueiro vai chamar você de **Pudim**.
+
+</details>
