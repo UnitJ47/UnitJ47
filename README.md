@@ -12,6 +12,8 @@ Eu sou **UnitJ47**. Em RPGs, leio os livros das estantes de todos os NPCs. Na vi
 
 ### ☾　O livro 47
 
+<a href="https://github.com/UnitJ47/UnitJ47/blob/main/art/avatar.jpg"><img align="right" src="./art/avatar.jpg" width="76" alt="O gato de olhos dourados e cachecol vermelho da biblioteca"></a>
+
 Na minha primeira noite de trabalho, a bibliotecária só me deu um aviso.
 
 > “Se o livro 47 miar, ponha um pires de leite na página 46.”
@@ -33,6 +35,12 @@ Na minha primeira noite de trabalho, a bibliotecária só me deu um aviso.
 <img src="./art/book.gif" alt="As páginas de um grimório viram sozinhas." width="100%">
 
 ### ✦　Ferramentas que eu crio
+
+**[Lunária 33](https://github.com/UnitJ47/Lunaria)**　<kbd>Leitura</kbd>　<kbd>Tradução</kbd>　<kbd>Saves</kbd>
+
+A Lunária abre um mangá da direita para a esquerda, lê um conto em voz alta e dá um rosto a cada integrante do seu grupo de RPG. Para conhecer o projeto, abra o conto ou experimente a Oficina com um elenco fictício.
+
+[Ler *A lua no bolso*](https://github.com/UnitJ47/Lunaria/blob/main/Exemplos/A_lua_no_bolso.pdf)　·　[Ver os 24 retratos](https://github.com/UnitJ47/Lunaria/tree/main/Retratos)　·　[↓ Oficina e código-fonte](https://github.com/UnitJ47/Lunaria/releases/tag/v33.0)
 
 **[Guardatexto](https://github.com/UnitJ47/Guardatexto)**　<kbd>RPG Maker</kbd>　<kbd>TXT</kbd>　<kbd>JSON</kbd>
 
