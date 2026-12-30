@@ -4,6 +4,12 @@
 
 <p align="center"><a href="https://github.com/UnitJ47/UnitJ47/blob/main/book-47.md">✦ Read Book 47</a>　·　<a href="https://github.com/UnitJ47?tab=repositories">Projects</a>　·　<a href="https://github.com/UnitJ47/UnitJ47/tree/main/art">Gallery</a>　·　<a href="https://github.com/UnitJ47?tab=stars">Stars</a></p>
 
+<p align="center">
+  <a href="https://github.com/UnitJ47/Lunaria/releases/download/v33.0/Lunaria_33_Windows_x64.zip"><img src="https://raw.githubusercontent.com/UnitJ47/Lunaria/main/galeria/lunaria-en.svg" width="420" alt="Download the full app · Lunária 33 · Windows x64 · ZIP · 485 MB"></a><br>
+  <b>Game translation · Books, comics and manga · Save editor</b><br>
+  <a href="https://github.com/UnitJ47/Lunaria/blob/main/README.en.md#getting-started">How to use Lunária</a>　·　<a href="https://github.com/UnitJ47/Lunaria/blob/main/README.en.md#portrait-studio--aurora-and-eclipse">Meet the 24 characters</a>　·　<a href="https://github.com/UnitJ47/Lunaria/releases/tag/v33.0">All downloads</a>
+</p>
+
 I’m **UnitJ47**. In RPGs, I read every book on every NPC’s shelf. In real life I do the reverse. I open a book and wonder what the person in the background would say if I could walk up and talk to them.
 
 <p align="center"><a href="https://github.com/UnitJ47/UnitJ47/blob/main/book-47.md#books"><img src="./art/books-en.svg" alt="Books" width="24%"></a> <a href="https://github.com/UnitJ47/UnitJ47/blob/main/book-47.md#rpg"><img src="./art/dice-en.svg" alt="RPG" width="24%"></a> <a href="https://github.com/UnitJ47/UnitJ47/blob/main/book-47.md#comics"><img src="./art/comics-en.svg" alt="Comics" width="24%"></a> <a href="https://github.com/UnitJ47/UnitJ47/blob/main/book-47.md#manga"><img src="./art/manga-en.svg" alt="Manga" width="24%"></a></p>
@@ -36,11 +42,19 @@ On my first night at work, the librarian gave me just one warning.
 
 ### ✦　Tools I build
 
-**[Lunária 33](https://github.com/UnitJ47/Lunaria/blob/main/README.en.md)**　<kbd>Reading</kbd>　<kbd>Translation</kbd>　<kbd>Game saves</kbd>
+**[Lunária 33](https://github.com/UnitJ47/Lunaria/blob/main/README.en.md)**　<kbd>Windows x64</kbd>　<kbd>RPG Maker</kbd>　<kbd>PDF / CBZ</kbd>
 
-Lunária lets you read manga from right to left, listen to a story in Portuguese and give every member of your RPG party a face. Start with the short story or try the save workshop with a fictional cast.
+I built Lunária to translate RPG dialogue, read the next chapter of a manga and make a poster of my party. The download includes a short story and a sample save to explore.
 
-[Read *A lua no bolso* (PT)](https://github.com/UnitJ47/Lunaria/blob/main/Exemplos/A_lua_no_bolso.pdf)　·　[Meet the 24 characters](https://github.com/UnitJ47/Lunaria/blob/main/README.en.md#portrait-studio--aurora-and-eclipse)　·　[↓ Workshop and source](https://github.com/UnitJ47/Lunaria/releases/tag/v33.0)
+**[↓ Download the full app · 485 MB ZIP](https://github.com/UnitJ47/Lunaria/releases/download/v33.0/Lunaria_33_Windows_x64.zip)**　·　[Illustrated guide](https://github.com/UnitJ47/Lunaria/blob/main/README.en.md#getting-started)
+
+Extract the ZIP, run `Lunaria_33_Windows_x64.exe` and keep the server window open. The app opens in your browser, with menus in Portuguese.
+
+- **Tradutor** (Translator) · Choose a language and add a copy of a TXT or JSON file. Click **Iniciar tradução**, then **Baixar ZIP**.
+- **Leitor** (Reader) · Open [*A lua no bolso*](https://github.com/UnitJ47/Lunaria/blob/main/Exemplos/A_lua_no_bolso.pdf) from the `Exemplos` folder and press <kbd>D</kbd> for a two-page spread.
+- **Editor de saves** (Save editor) · Open `Exemplos/Elenco_24.json` and press <kbd>Alt</kbd> + <kbd>G</kbd>. Lock your favorite portrait and shuffle the rest of the party.
+
+---
 
 **[Guardatexto](https://github.com/UnitJ47/Guardatexto)**　<kbd>RPG Maker</kbd>　<kbd>TXT</kbd>　<kbd>JSON</kbd>
 
