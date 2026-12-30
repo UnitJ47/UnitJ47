@@ -4,6 +4,12 @@
 
 <p align="center"><a href="https://github.com/UnitJ47/UnitJ47/blob/main/livro-47.md">✦ Ler o livro 47</a>　·　<a href="https://github.com/UnitJ47?tab=repositories">Projetos</a>　·　<a href="https://github.com/UnitJ47/UnitJ47/tree/main/art">Galeria</a>　·　<a href="https://github.com/UnitJ47?tab=stars">Favoritos</a></p>
 
+<p align="center">
+  <a href="https://github.com/UnitJ47/Lunaria/releases/download/v33.0/Lunaria_33_Windows_x64.zip"><img src="https://raw.githubusercontent.com/UnitJ47/Lunaria/main/galeria/lunaria-pt.svg" width="420" alt="Baixar o aplicativo completo · Lunária 33 · Windows x64 · ZIP · 485 MB"></a><br>
+  <b>Tradução de jogos · Livros, HQs e mangás · Editor de saves</b><br>
+  <a href="https://github.com/UnitJ47/Lunaria#como-usar">Como usar a Lunária</a>　·　<a href="https://github.com/UnitJ47/Lunaria#ateli%C3%AA-de-retratos--aurora-e-eclipse">Ver os 24 retratos</a>　·　<a href="https://github.com/UnitJ47/Lunaria/releases/tag/v33.0">Todos os downloads</a>
+</p>
+
 Eu sou **UnitJ47**. Em RPGs, leio os livros das estantes de todos os NPCs. Na vida real, faço o contrário. Abro um livro e fico imaginando que diálogo apareceria se eu pudesse falar com o figurante lá no fundo.
 
 <p align="center"><a href="https://github.com/UnitJ47/UnitJ47/blob/main/livro-47.md#livros"><img src="./art/books-pt.svg" alt="Livros" width="24%"></a> <a href="https://github.com/UnitJ47/UnitJ47/blob/main/livro-47.md#rpg"><img src="./art/dice-pt.svg" alt="RPG" width="24%"></a> <a href="https://github.com/UnitJ47/UnitJ47/blob/main/livro-47.md#hqs"><img src="./art/comics-pt.svg" alt="HQs" width="24%"></a> <a href="https://github.com/UnitJ47/UnitJ47/blob/main/livro-47.md#mangas"><img src="./art/manga-pt.svg" alt="Mangás" width="24%"></a></p>
@@ -36,11 +42,19 @@ Na minha primeira noite de trabalho, a bibliotecária só me deu um aviso.
 
 ### ✦　Ferramentas que eu crio
 
-**[Lunária 33](https://github.com/UnitJ47/Lunaria)**　<kbd>Leitura</kbd>　<kbd>Tradução</kbd>　<kbd>Saves</kbd>
+**[Lunária 33](https://github.com/UnitJ47/Lunaria)**　<kbd>Windows x64</kbd>　<kbd>RPG Maker</kbd>　<kbd>PDF / CBZ</kbd>
 
-A Lunária abre um mangá da direita para a esquerda, lê um conto em voz alta e dá um rosto a cada integrante do seu grupo de RPG. Para conhecer o projeto, abra o conto ou experimente a Oficina com um elenco fictício.
+Criei a Lunária para traduzir as falas de um RPG, ler o próximo capítulo de um mangá e montar um pôster com o grupo da minha partida. O ZIP inclui um conto e um elenco fictício para experimentar.
 
-[Ler *A lua no bolso*](https://github.com/UnitJ47/Lunaria/blob/main/Exemplos/A_lua_no_bolso.pdf)　·　[Ver os 24 retratos](https://github.com/UnitJ47/Lunaria#ateli%C3%AA-de-retratos--aurora-e-eclipse)　·　[↓ Oficina e código-fonte](https://github.com/UnitJ47/Lunaria/releases/tag/v33.0)
+**[↓ Baixar o aplicativo completo · ZIP de 485 MB](https://github.com/UnitJ47/Lunaria/releases/download/v33.0/Lunaria_33_Windows_x64.zip)**　·　[Guia ilustrado](https://github.com/UnitJ47/Lunaria#como-usar)
+
+Extraia o ZIP, abra `Lunaria_33_Windows_x64.exe` e deixe a janela do servidor aberta. A Lunária abre no navegador.
+
+- **Tradutor** · Escolha o idioma e adicione uma cópia do TXT ou JSON. Clique em **Iniciar tradução** e depois em **Baixar ZIP**.
+- **Leitor** · Abra [*A lua no bolso*](https://github.com/UnitJ47/Lunaria/blob/main/Exemplos/A_lua_no_bolso.pdf) na pasta `Exemplos` e pressione <kbd>D</kbd> para ler duas páginas de cada vez.
+- **Editor de saves** · Abra `Exemplos/Elenco_24.json` e pressione <kbd>Alt</kbd> + <kbd>G</kbd>. Fixe seu retrato favorito e sorteie o resto do grupo.
+
+---
 
 **[Guardatexto](https://github.com/UnitJ47/Guardatexto)**　<kbd>RPG Maker</kbd>　<kbd>TXT</kbd>　<kbd>JSON</kbd>
 
