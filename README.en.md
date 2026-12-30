@@ -12,6 +12,8 @@ I’m **UnitJ47**. In RPGs, I read every book on every NPC’s shelf. In real li
 
 ### ☾　Book 47
 
+<a href="https://github.com/UnitJ47/UnitJ47/blob/main/art/avatar.jpg"><img align="right" src="./art/avatar.jpg" width="76" alt="The library cat with golden eyes and a red scarf"></a>
+
 On my first night at work, the librarian gave me just one warning.
 
 > “If book 47 meows, leave a saucer of milk on page 46.”
@@ -33,6 +35,12 @@ On my first night at work, the librarian gave me just one warning.
 <img src="./art/book.gif" alt="A spellbook turns its own pages." width="100%">
 
 ### ✦　Tools I build
+
+**[Lunária 33](https://github.com/UnitJ47/Lunaria/blob/main/README.en.md)**　<kbd>Reading</kbd>　<kbd>Translation</kbd>　<kbd>Game saves</kbd>
+
+Lunária lets you read manga from right to left, listen to a story in Portuguese and give every member of your RPG party a face. Start with the short story or try the save workshop with a fictional cast.
+
+[Read *A lua no bolso* (PT)](https://github.com/UnitJ47/Lunaria/blob/main/Exemplos/A_lua_no_bolso.pdf)　·　[Meet the 24 characters](https://github.com/UnitJ47/Lunaria/tree/main/Retratos)　·　[↓ Workshop and source](https://github.com/UnitJ47/Lunaria/releases/tag/v33.0)
 
 **[Guardatexto](https://github.com/UnitJ47/Guardatexto)**　<kbd>RPG Maker</kbd>　<kbd>TXT</kbd>　<kbd>JSON</kbd>
 
